@@ -18,7 +18,7 @@ class Client {
 class Contact {
   constructor(data = {}) {
     this.id = data.id ?? null;
-    this.name = data.name ?? "";
+    this.name = data.name ?? " ";
     this.surname = data.surname ?? "";
     this.emailAddress = data.email_address ?? data.emailAddress ?? "";
     this.clientCode = data.client_code ?? data.clientCode ?? "";
