@@ -31,6 +31,7 @@ export class ContactController {
 
   _bindEvents() {
     this._view.bindSubmit((data) => this._handleSubmit(data));
+    this._view.bindReset(() => this._view.reset());
     this._view.bindUnlinkLink((e, data) => this._unlinkContact(data.contactId, data.clientCode));
   }
 
